@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+/* 
+body {
+  margin: 0;
+  background-color: #FAF6F0;
+  color: #6F4E37;
+  font-family: sans-serif;
+} */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFFCF8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
